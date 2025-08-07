@@ -1,0 +1,15 @@
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\bin\Debug\textBlocksLearning.exe.config
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\bin\Debug\textBlocksLearning.exe
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\bin\Debug\textBlocksLearning.pdb
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.csproj.AssemblyReference.cache
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\MainWindow.g.cs
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\App.g.cs
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning_MarkupCompile.cache
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning_MarkupCompile.lref
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\MainWindow.baml
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.g.resources
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.Properties.Resources.resources
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.csproj.GenerateResource.cache
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.csproj.CoreCompileInputs.cache
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.exe
+C:\Users\acd07\Documents\Practicals\C#\textBlocksLearning\obj\Debug\textBlocksLearning.pdb

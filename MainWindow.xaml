@@ -1,0 +1,19 @@
+﻿<Window x:Class="textBlocksLearning.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:textBlocksLearning"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="200" Width="300">
+    <StackPanel>
+        <TextBlock>Hello world, I am using <Bold>WPF!</Bold>
+            <LineBreak/>
+            Go to <Hyperlink NavigateUri="https://www.google.com" RequestNavigate="Hyperlink_RequestNavigate">Google</Hyperlink> for more information.
+        </TextBlock>
+        <TextBlock TextWrapping="Wrap" TextAlignment="Left">Lorem ipsum dolor sit amet, <Span Foreground="DarkMagenta">consectetur adipiscing elit.</Span>consectetur adipiscing elit. Vivamus arcu neque, pellentesque eget aliquet eu, vehicula sit amet lectus. Nam nec nunc lectus. Fusce sit amet tortor sed diam porttitor rhoncus ut vitae turpis. In hac habitasse platea dictumst. Nam sit amet maximus dolor, ac pharetra ligula. Praesent sollicitudin ut lacus in ultrices. Duis dui sem, ultrices a nunc nec, facilisis sagittis mi. Vivamus blandit odio in risus tincidunt, et feugiat lorem tempor. Vestibulum tincidunt id nibh sed fermentum. Phasellus augue dui, aliquet ac molestie sit amet, auctor in libero. Nullam hendrerit sagittis augue sodales placerat.
+            
+            <Span Foreground="Aqua">Sed ut lorem augue.</Span>Sed ut lorem augue. Aliquam tincidunt vel orci vel porttitor. Cras congue sapien id augue tristique sodales. Fusce euismod consectetur auctor. Maecenas iaculis sagittis facilisis. Proin molestie sit amet neque id bibendum. Nulla sem justo, commodo sit amet ultricies ut, porttitor quis lectus. Donec volutpat congue risus. In rutrum a urna nec egestas. Nunc rutrum elit id velit viverra, sed condimentum justo iaculis. Sed vitae ligula ex. Vestibulum sapien felis, pharetra pellentesque nisi et, tincidunt accumsan nibh. In eget nisi malesuada, finibus eros non, laoreet turpis. Nunc quis dignissim metus. Proin nec lectus massa. Interdum et malesuada fames ac ante ipsum primis in faucibus.
+        </TextBlock>
+    </StackPanel>
+</Window>
